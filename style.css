@@ -339,6 +339,40 @@ ul {
   opacity: 0.85;
 }
 
+/* Enhanced Footer Styling */
+
+.footer {
+    padding: 3rem 5%;
+    line-height: 1.8;
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #e50914;
+    text-decoration: underline;
+}
+
+.footer-title {
+    margin-top: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+.footer-note {
+    color: var(--text-muted);
+    margin-top: 0.8rem;
+}
+
+.footer-links a:focus-visible {
+    outline: 2px solid #e50914;
+    outline-offset: 4px;
+}
+
+
 /* 7. Responsive Design (Tablet & Mobile) */
 @media (max-width: 768px) {
   .navbar {
@@ -396,4 +430,18 @@ ul {
   .movie-card {
     flex: 0 0 135px;
   }
+ 
 }
+.navbar .navbar-left a.signin-btn {
+    background-color: #e50914 !important;
+    color: #ffffff !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none !important;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.navbar .navbar-left a.signin-btn:hover {
+    background-color: #b20710 !important;
+} 
