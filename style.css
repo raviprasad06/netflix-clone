@@ -1,0 +1,399 @@
+/* ==========================================================================
+   Netflix Clone - CSS3 Stylesheet (Pure HTML & CSS, No JavaScript)
+   ========================================================================== */
+
+/* 1. Theme Colors */
+:root {
+  --bg-black: #000000;
+  --bg-dark: #141414;
+  --bg-card: #1c1c1c;
+  --netflix-red: #e50914;
+  --netflix-red-hover: #f40612;
+  --text-white: #ffffff;
+  --text-muted: #b3b3b3;
+  --border-dark: #262626;
+}
+
+/* 2. Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* 3. Navigation Bar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 68px;
+  padding: 0.75rem 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.92) 20%, rgba(0, 0, 0, 0.45) 75%, transparent);
+  z-index: 100;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.logo img {
+  height: 32px;
+  width: auto;
+  display: block;
+}
+
+.nav-links ul {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.nav-links a {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text-white);
+  font-weight: 600;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.nav-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-white);
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-icon:hover {
+  color: var(--netflix-red);
+  transform: scale(1.08);
+}
+
+.profile-avatar {
+  display: inline-flex;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.25s ease;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.06);
+}
+
+/* 4. Hero Banner (Background image + Dark gradient overlay) */
+.hero {
+  position: relative;
+  min-height: 78vh;
+  max-height: 760px;
+  padding: 7rem 4% 4.5rem;
+  display: flex;
+  align-items: flex-end;
+  background-color: var(--bg-black);
+  background-image:
+    linear-gradient(to top, #000000 6%, rgba(0, 0, 0, 0.52) 45%, rgba(0, 0, 0, 0.35) 100%),
+    linear-gradient(to right, rgba(0, 0, 0, 0.9) 14%, rgba(0, 0, 0, 0.42) 56%, transparent 85%),
+    url("images/hero-bg.jpg");
+  background-size: cover;
+  background-position: center 20%;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero-badge {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  background-color: var(--netflix-red);
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.08;
+  margin-bottom: 0.7rem;
+}
+
+.hero-meta {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: #46d369;
+  margin-bottom: 0.85rem;
+}
+
+.hero-description {
+  font-size: 1.02rem;
+  color: #e5e5e5;
+  margin-bottom: 1.6rem;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+/* Reusable Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.72rem 1.65rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: opacity 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-play {
+  background-color: var(--text-white);
+  color: var(--bg-black);
+}
+
+.btn-play:hover {
+  opacity: 0.85;
+}
+
+.btn-info {
+  background-color: rgba(109, 109, 110, 0.78);
+  color: var(--text-white);
+}
+
+.btn-info:hover {
+  background-color: rgba(109, 109, 110, 0.52);
+}
+
+/* 5. Movie Sections & Horizontal Poster Rows */
+.movie-row {
+  padding: 0.75rem 0 1.4rem;
+}
+
+.row-title {
+  padding: 0 4%;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.65rem;
+}
+
+/* Horizontal scrolling with CSS overflow-x */
+.poster-row {
+  display: flex;
+  gap: 0.95rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 0.65rem 4% 1.1rem;
+}
+
+/* Clean dark scrollbar for desktop browsers */
+.poster-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.poster-row::-webkit-scrollbar-track {
+  background: var(--bg-black);
+}
+
+.poster-row::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 3px;
+}
+
+.poster-row::-webkit-scrollbar-thumb:hover {
+  background: var(--netflix-red);
+}
+
+/* Movie Poster Card (2:3 Netflix poster proportions) */
+.movie-card {
+  position: relative;
+  flex: 0 0 185px;
+  aspect-ratio: 2 / 3;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.07);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.9);
+  border-color: rgba(255, 255, 255, 0.5);
+  z-index: 5;
+}
+
+.movie-poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Caption overlay shown smoothly on hover */
+.card-info {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 2rem 0.7rem 0.7rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 25%, transparent);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.movie-card:hover .card-info {
+  opacity: 1;
+}
+
+.card-info h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+}
+
+.card-info p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* 6. Footer */
+.footer {
+  margin-top: 2rem;
+  padding: 2.2rem 4%;
+  text-align: center;
+  background-color: var(--bg-dark);
+  border-top: 1px solid var(--border-dark);
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+}
+
+.footer-links a:hover {
+  color: var(--text-white);
+  text-decoration: underline;
+}
+
+.footer-title {
+  color: var(--text-white);
+  font-weight: 600;
+}
+
+.footer-note {
+  margin-top: 0.3rem;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+/* 7. Responsive Design (Tablet & Mobile) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    background-color: rgba(0, 0, 0, 0.92);
+  }
+
+  .navbar-left {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+  }
+
+  .nav-links ul {
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.88rem;
+  }
+
+  .navbar-right {
+    position: absolute;
+    top: 0.75rem;
+    right: 4%;
+  }
+
+  .hero {
+    min-height: 60vh;
+    max-height: 540px;
+    padding-top: 8.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .movie-card {
+    flex: 0 0 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo img {
+    height: 24px;
+  }
+
+  .hero-buttons .btn {
+    padding: 0.62rem 1.25rem;
+    font-size: 0.92rem;
+  }
+
+  .movie-card {
+    flex: 0 0 135px;
+  }
+}
