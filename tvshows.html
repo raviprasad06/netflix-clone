@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Series | Streaming Discovery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="images/logo.png" alt="Brand Logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="movies.html">Movies</a></li>
+          <li><a href="tvshows.html" class="active">TV Shows</a></li>
+          <li><a href="mylist.html">My List</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="navbar-right">
+      <a href="movies.html" class="nav-icon" title="Explore Movies" aria-label="Explore Movies">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </a>
+      <a href="login.html" class="signin-btn">Sign In</a>
+      <a href="profile.html" class="profile-avatar" title="Profile" aria-label="User Profile">
+        <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+          <rect width="36" height="36" rx="5" fill="#e50914"></rect>
+          <circle cx="12" cy="13" r="2.2" fill="#ffffff"></circle>
+          <circle cx="24" cy="13" r="2.2" fill="#ffffff"></circle>
+          <path d="M10 21c2.2 3.2 5 4.5 8 4.5s5.8-1.3 8-4.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-main">
+    <section class="page-header">
+      <div class="page-header-text">
+        <h1>Explore <span>Series</span></h1>
+        <p>Discover binge-worthy web series, seasons, and episode guides across genres.</p>
+      </div>
+      <a href="index.html" class="back-home-link">&larr; Back to Home</a>
+    </section>
+
+    <!-- Series Category Pills -->
+    <nav class="filter-bar" aria-label="Series Categories">
+      <a href="#popular-series" class="filter-pill active">All Series</a>
+      <a href="#popular-series" class="filter-pill">Drama</a>
+      <a href="#most-watched" class="filter-pill">Crime</a>
+      <a href="#trending-web" class="filter-pill">Documentary</a>
+      <a href="#trending-web" class="filter-pill">Anime</a>
+      <a href="#popular-series" class="filter-pill">Sci-Fi</a>
+    </nav>
+
+    <!-- Featured TV Series Spotlight -->
+    <section class="featured-series-banner" aria-label="Featured TV Series">
+      <div class="featured-series-media" role="img" aria-label="Featured TV Series Artwork"></div>
+      <div class="featured-series-body">
+        <span class="hero-badge">Featured Series</span>
+        <h2>Crimson Tideway: Origins</h2>
+        <div class="series-meta-line">3 Seasons &bull; 24 Episodes &bull; Crime Mystery &bull; 97% Match</div>
+        <p>
+          A coastal detective uncovers a decade-old conspiracy connecting three missing vessels and a secret research lab beneath the harbor.
+        </p>
+        <div class="hero-buttons">
+          <a href="trailer.html" class="btn btn-play">&#9654; Watch S1:E1</a>
+          <a href="details.html" class="btn btn-info">&#9432; Series Info</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Series (Wide Cards with Seasons & Episodes) -->
+    <section class="grid-section" id="popular-series">
+      <h2 class="grid-section-title">Popular Series</h2>
+      <div class="series-grid">
+        <a href="details.html" class="series-card">
+          <div class="series-thumb">
+            <img src="images/movie6.jpg" alt="Glass Kingdom" />
+            <span class="series-genre-tag">Drama</span>
+          </div>
+          <div class="series-card-body">
+            <h3>Glass Kingdom</h3>
+            <div class="series-episodes">3 Seasons &bull; 30 Episodes</div>
+            <p>Royal intrigue and survival in a fractured modern empire.</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="series-card">
+          <div class="series-thumb">
+            <img src="images/movie8.jpg" alt="Solaris Drift" />
+            <span class="series-genre-tag">Sci-Fi</span>
+          </div>
+          <div class="series-card-body">
+            <h3>Solaris Drift</h3>
+            <div class="series-episodes">2 Seasons &bull; 16 Episodes</div>
+            <p>A deep-space colony faces an unexplained shift in time.</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="series-card">
+          <div class="series-thumb">
+            <img src="images/movie1.jpg" alt="Shadow Protocol" />
+            <span class="series-genre-tag">Crime</span>
+          </div>
+          <div class="series-card-body">
+            <h3>Shadow Protocol</h3>
+            <div class="series-episodes">2 Seasons &bull; 20 Episodes</div>
+            <p>Cyber-investigators track down an anonymous digital syndicate.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Most Watched Series (Ranked List) -->
+    <section class="grid-section" id="most-watched">
+      <h2 class="grid-section-title">Most Watched Series</h2>
+      <div class="ranked-grid">
+        <a href="details.html" class="ranked-card">
+          <span class="rank-number">01</span>
+          <div>
+            <h3>Crimson Tideway</h3>
+            <p>3 Seasons &bull; 24 Episodes &bull; Crime</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="ranked-card">
+          <span class="rank-number">02</span>
+          <div>
+            <h3>Beyond Horizon</h3>
+            <p>4 Seasons &bull; 36 Episodes &bull; Sci-Fi</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="ranked-card">
+          <span class="rank-number">03</span>
+          <div>
+            <h3>Midnight Express</h3>
+            <p>2 Seasons &bull; 18 Episodes &bull; Crime</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="ranked-card">
+          <span class="rank-number">04</span>
+          <div>
+            <h3>Frostbite Peak</h3>
+            <p>1 Season &bull; 8 Episodes &bull; Documentary</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Trending Web Series (Anime, Documentary, Drama) -->
+    <section class="grid-section" id="trending-web">
+      <h2 class="grid-section-title">Trending Web Series</h2>
+      <div class="series-grid">
+        <a href="details.html" class="series-card">
+          <div class="series-thumb">
+            <img src="images/movie4.jpg" alt="Neon Drift: Cyber City" />
+            <span class="series-genre-tag">Anime</span>
+          </div>
+          <div class="series-card-body">
+            <h3>Neon Drift: Cyber City</h3>
+            <div class="series-episodes">1 Season &bull; 12 Episodes</div>
+            <p>High-octane animated series set in Neo-Tokyo 2099.</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="series-card">
+          <div class="series-thumb">
+            <img src="images/movie5.jpg" alt="Untold Peaks" />
+            <span class="series-genre-tag">Documentary</span>
+          </div>
+          <div class="series-card-body">
+            <h3>Untold Peaks</h3>
+            <div class="series-episodes">1 Season &bull; 6 Episodes</div>
+            <p>Real-life expeditions across the world's highest glaciers.</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="series-card">
+          <div class="series-thumb">
+            <img src="images/movie3.jpg" alt="Harbor Files" />
+            <span class="series-genre-tag">Crime</span>
+          </div>
+          <div class="series-card-body">
+            <h3>Harbor Files</h3>
+            <div class="series-episodes">2 Seasons &bull; 14 Episodes</div>
+            <p>Investigative docudrama uncovering cold maritime cases.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="tvshows.html">TV Shows</a>
+      <a href="mylist.html">My List</a>
+      <a href="subscription.html">Subscription Plans</a>
+      <a href="profile.html">Profile</a>
+      <a href="homepage.html">About Project</a>
+      <a href="login.html">Sign In</a>
+    </div>
+    <p class="footer-title">Made by &mdash; Ravi Prasad | Renuka | Ravi Kumar</p>
+    <p class="footer-note">&copy; 2026 Streaming Discovery Project | Pure HTML5 &amp; CSS3</p>
+  </footer>
+</body>
+
+</html>

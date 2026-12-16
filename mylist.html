@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My List | Streaming Discovery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="images/logo.png" alt="Brand Logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="movies.html">Movies</a></li>
+          <li><a href="tvshows.html">TV Shows</a></li>
+          <li><a href="mylist.html" class="active">My List</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="navbar-right">
+      <a href="movies.html" class="nav-icon" title="Explore Movies" aria-label="Explore Movies">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </a>
+      <a href="login.html" class="signin-btn">Sign In</a>
+      <a href="profile.html" class="profile-avatar" title="Profile" aria-label="User Profile">
+        <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+          <rect width="36" height="36" rx="5" fill="#e50914"></rect>
+          <circle cx="12" cy="13" r="2.2" fill="#ffffff"></circle>
+          <circle cx="24" cy="13" r="2.2" fill="#ffffff"></circle>
+          <path d="M10 21c2.2 3.2 5 4.5 8 4.5s5.8-1.3 8-4.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-main">
+    <section class="page-header">
+      <div class="page-header-text">
+        <h1>My <span>List</span></h1>
+        <p>Your personal collection of saved favourite movies and TV shows.</p>
+      </div>
+      <a href="index.html" class="back-home-link">&larr; Back to Home</a>
+    </section>
+
+    <!-- My Favourite Movies -->
+    <section class="grid-section" aria-label="My Favourite Movies">
+      <h2 class="grid-section-title">My Favourite Movies</h2>
+      <div class="movie-grid">
+        <a href="details.html" class="movie-card">
+          <img src="images/movie1.jpg" alt="Shadow Protocol poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Shadow Protocol</h3>
+            <p>Movie &bull; 2026</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <img src="images/movie2.jpg" alt="Beyond Horizon poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Beyond Horizon</h3>
+            <p>Movie &bull; 2025</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <img src="images/movie4.jpg" alt="Neon Drift poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Neon Drift</h3>
+            <p>Movie &bull; 2026</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <img src="images/movie7.jpg" alt="Midnight Express poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Midnight Express</h3>
+            <p>Movie &bull; 2024</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Saved TV Shows -->
+    <section class="grid-section" aria-label="Saved TV Shows">
+      <h2 class="grid-section-title">Saved TV Shows</h2>
+      <div class="movie-grid">
+        <a href="details.html" class="movie-card">
+          <img src="images/movie3.jpg" alt="Crimson Tideway poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Crimson Tideway</h3>
+            <p>3 Seasons &bull; 24 Episodes</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <img src="images/movie6.jpg" alt="Glass Kingdom poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Glass Kingdom</h3>
+            <p>3 Seasons &bull; 30 Episodes</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <img src="images/movie8.jpg" alt="Solaris Drift poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Solaris Drift</h3>
+            <p>2 Seasons &bull; 16 Episodes</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <img src="images/movie5.jpg" alt="Frostbite Peak poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Frostbite Peak</h3>
+            <p>1 Season &bull; 8 Episodes</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Empty-State Message (for when no titles are saved) -->
+      <div class="empty-state-box">
+        <h3>Looking for more titles?</h3>
+        <p>
+          If your list is empty, no titles have been saved yet. Browse Movies or TV Shows to discover new favourites for your watchlist.
+        </p>
+        <div class="profile-nav-actions">
+          <a href="movies.html" class="btn btn-red">Explore Movies</a>
+          <a href="tvshows.html" class="btn btn-outline">Explore Series</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="tvshows.html">TV Shows</a>
+      <a href="mylist.html">My List</a>
+      <a href="subscription.html">Subscription Plans</a>
+      <a href="profile.html">Profile</a>
+      <a href="homepage.html">About Project</a>
+      <a href="login.html">Sign In</a>
+    </div>
+    <p class="footer-title">Made by &mdash; Ravi Prasad | Renuka | Ravi Kumar</p>
+    <p class="footer-note">&copy; 2026 Streaming Discovery Project | Pure HTML5 &amp; CSS3</p>
+  </footer>
+</body>
+
+</html>
