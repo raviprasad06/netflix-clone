@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Movies | Streaming Discovery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="images/logo.png" alt="Brand Logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="movies.html" class="active">Movies</a></li>
+          <li><a href="tvshows.html">TV Shows</a></li>
+          <li><a href="mylist.html">My List</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="navbar-right">
+      <a href="movies.html" class="nav-icon" title="Explore Movies" aria-label="Explore Movies">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </a>
+      <a href="login.html" class="signin-btn">Sign In</a>
+      <a href="profile.html" class="profile-avatar" title="Profile" aria-label="User Profile">
+        <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+          <rect width="36" height="36" rx="5" fill="#e50914"></rect>
+          <circle cx="12" cy="13" r="2.2" fill="#ffffff"></circle>
+          <circle cx="24" cy="13" r="2.2" fill="#ffffff"></circle>
+          <path d="M10 21c2.2 3.2 5 4.5 8 4.5s5.8-1.3 8-4.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-main">
+    <section class="page-header">
+      <div class="page-header-text">
+        <h1>Explore <span>Movies</span></h1>
+        <p>Browse our full film catalog by genre, top ratings, and latest releases.</p>
+      </div>
+      <a href="index.html" class="back-home-link">&larr; Back to Home</a>
+    </section>
+
+    <!-- Genre Filter Categories -->
+    <nav class="filter-bar" aria-label="Movie Genres">
+      <a href="#top-rated" class="filter-pill active">Top Rated</a>
+      <a href="#recent-releases" class="filter-pill">Recently Released</a>
+      <a href="#action" class="filter-pill">Action</a>
+      <a href="#comedy" class="filter-pill">Comedy</a>
+      <a href="#thriller" class="filter-pill">Thriller</a>
+      <a href="#romance" class="filter-pill">Romance</a>
+      <a href="#scifi" class="filter-pill">Sci-Fi</a>
+      <a href="#horror" class="filter-pill">Horror</a>
+    </nav>
+
+    <!-- Top Rated Movies -->
+    <section class="grid-section" id="top-rated">
+      <h2 class="grid-section-title">Top Rated Movies</h2>
+      <div class="movie-grid">
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 9.1</span>
+          <img src="images/movie2.jpg" alt="Beyond Horizon poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Beyond Horizon</h3>
+            <p>2025 &bull; &#9733; 9.1</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.9</span>
+          <img src="images/movie1.jpg" alt="Shadow Protocol poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Shadow Protocol</h3>
+            <p>2026 &bull; &#9733; 8.9</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.7</span>
+          <img src="images/movie6.jpg" alt="Glass Kingdom poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Glass Kingdom</h3>
+            <p>2025 &bull; &#9733; 8.7</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.5</span>
+          <img src="images/movie4.jpg" alt="Neon Drift poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Neon Drift</h3>
+            <p>2026 &bull; &#9733; 8.5</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Recently Released Movies -->
+    <section class="grid-section" id="recent-releases">
+      <h2 class="grid-section-title">Recently Released Movies</h2>
+      <div class="movie-grid">
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.6</span>
+          <img src="images/movie8.jpg" alt="Solaris Drift poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Solaris Drift</h3>
+            <p>2026 &bull; &#9733; 8.6</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.3</span>
+          <img src="images/movie7.jpg" alt="Midnight Express poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Midnight Express</h3>
+            <p>2026 &bull; &#9733; 8.3</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.1</span>
+          <img src="images/movie5.jpg" alt="Frostbite Peak poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Frostbite Peak</h3>
+            <p>2025 &bull; &#9733; 8.1</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.0</span>
+          <img src="images/movie3.jpg" alt="Crimson Tideway poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Crimson Tideway</h3>
+            <p>2025 &bull; &#9733; 8.0</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Action & Sci-Fi -->
+    <section class="grid-section" id="action">
+      <h2 class="grid-section-title" id="scifi">Action &amp; Sci-Fi</h2>
+      <div class="movie-grid">
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.8</span>
+          <img src="images/movie4.jpg" alt="Neon Drift poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Neon Drift</h3>
+            <p>2026 &bull; Action &bull; &#9733; 8.8</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.9</span>
+          <img src="images/movie1.jpg" alt="Shadow Protocol poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Shadow Protocol</h3>
+            <p>2026 &bull; Sci-Fi &bull; &#9733; 8.9</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 9.1</span>
+          <img src="images/movie2.jpg" alt="Beyond Horizon poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Beyond Horizon</h3>
+            <p>2025 &bull; Sci-Fi &bull; &#9733; 9.1</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.4</span>
+          <img src="images/movie8.jpg" alt="Solaris Drift poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Solaris Drift</h3>
+            <p>2026 &bull; Sci-Fi &bull; &#9733; 8.4</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Comedy & Romance -->
+    <section class="grid-section" id="comedy">
+      <h2 class="grid-section-title" id="romance">Comedy &amp; Romance</h2>
+      <div class="movie-grid">
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 7.9</span>
+          <img src="images/movie6.jpg" alt="Glass Kingdom poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Glass Kingdom</h3>
+            <p>2025 &bull; Romance &bull; &#9733; 7.9</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 7.8</span>
+          <img src="images/movie3.jpg" alt="Sunday in Paris poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Sunday in Paris</h3>
+            <p>2024 &bull; Comedy &bull; &#9733; 7.8</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.0</span>
+          <img src="images/movie5.jpg" alt="Winter Letters poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Winter Letters</h3>
+            <p>2024 &bull; Romance &bull; &#9733; 8.0</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 7.7</span>
+          <img src="images/movie7.jpg" alt="Campus Chaos poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Campus Chaos</h3>
+            <p>2025 &bull; Comedy &bull; &#9733; 7.7</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Thriller & Horror -->
+    <section class="grid-section" id="thriller">
+      <h2 class="grid-section-title" id="horror">Thriller &amp; Horror</h2>
+      <div class="movie-grid">
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.4</span>
+          <img src="images/movie7.jpg" alt="Midnight Express poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Midnight Express</h3>
+            <p>2024 &bull; Thriller &bull; &#9733; 8.4</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.2</span>
+          <img src="images/movie5.jpg" alt="Frostbite Peak poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Frostbite Peak</h3>
+            <p>2024 &bull; Thriller &bull; &#9733; 8.2</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 8.1</span>
+          <img src="images/movie3.jpg" alt="The Hollow Tide poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>The Hollow Tide</h3>
+            <p>2025 &bull; Horror &bull; &#9733; 8.1</p>
+          </div>
+        </a>
+
+        <a href="details.html" class="movie-card">
+          <span class="rating-badge">&#9733; 7.9</span>
+          <img src="images/movie8.jpg" alt="Dark Orbit poster" class="movie-poster" />
+          <div class="card-info">
+            <h3>Dark Orbit</h3>
+            <p>2026 &bull; Horror &bull; &#9733; 7.9</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="tvshows.html">TV Shows</a>
+      <a href="mylist.html">My List</a>
+      <a href="subscription.html">Subscription Plans</a>
+      <a href="profile.html">Profile</a>
+      <a href="homepage.html">About Project</a>
+      <a href="login.html">Sign In</a>
+    </div>
+    <p class="footer-title">Made by &mdash; Ravi Prasad | Renuka | Ravi Kumar</p>
+    <p class="footer-note">&copy; 2026 Streaming Discovery Project | Pure HTML5 &amp; CSS3</p>
+  </footer>
+</body>
+
+</html>

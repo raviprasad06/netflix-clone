@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription Plans | Netflix Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <a href="index.html" class="logo" aria-label="Netflix Clone Home">
+        <img src="images/logo.png" alt="Netflix Logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="movies.html">Movies</a></li>
+          <li><a href="tvshows.html">TV Shows</a></li>
+          <li><a href="mylist.html">My List</a></li>
+          <li><a href="subscription.html" class="active">Subscription</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="navbar-right">
+      <a href="movies.html" class="nav-icon" title="Browse Movies" aria-label="Browse Movies">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"
+          aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </a>
+      <a href="login.html" class="signin-btn">Sign In</a>
+      <a href="profile.html" class="profile-avatar" title="Student Profile" aria-label="User Profile">
+        <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+          <rect width="36" height="36" rx="5" fill="#e50914"></rect>
+          <circle cx="12" cy="13" r="2.2" fill="#ffffff"></circle>
+          <circle cx="24" cy="13" r="2.2" fill="#ffffff"></circle>
+          <path d="M10 21c2.2 3.2 5 4.5 8 4.5s5.8-1.3 8-4.5" fill="none" stroke="#ffffff" stroke-width="2.4"
+            stroke-linecap="round"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-main">
+    <section class="page-header">
+      <div class="page-header-text">
+        <h1>Subscription <span>Plans</span></h1>
+        <p>Choose the plan that fits your entertainment needs. Upgrade or cancel anytime.</p>
+      </div>
+      <a href="index.html" class="back-home-link">&larr; Back to Home</a>
+    </section>
+
+    <section class="subscription-section" aria-label="Pricing Plans">
+      <div class="subscription-intro">
+        <h2>Flexible Plans for Every Viewer</h2>
+        <p>Stream unlimited movies, TV shows, and originals across your favorite devices.</p>
+      </div>
+
+      <!-- Three Pricing Cards Side-by-Side on Desktop -->
+      <div class="plans-grid">
+        <!-- BASIC PLAN -->
+        <article class="plan-card">
+          <div class="plan-header-box">
+            <span class="plan-tier-tag">720p HD</span>
+            <h3 class="plan-name">Basic Plan</h3>
+            <p class="plan-price">&#8377;149<span>/month</span></p>
+            <p class="plan-tagline">Great for solo streaming on a single screen.</p>
+          </div>
+
+          <ul class="plan-features">
+            <li>720p resolution</li>
+            <li>Watch on 1 device</li>
+            <li>Basic streaming quality</li>
+            <li>Unlimited movies &amp; TV shows</li>
+          </ul>
+
+          <a href="subscribe-confirm.html" class="btn-subscribe">Subscribe Now &rarr;</a>
+        </article>
+
+        <!-- STANDARD PLAN -->
+        <article class="plan-card">
+          <div class="plan-header-box">
+            <span class="plan-tier-tag">1080p Full HD</span>
+            <h3 class="plan-name">Standard Plan</h3>
+            <p class="plan-price">&#8377;299<span>/month</span></p>
+            <p class="plan-tagline">Ideal for couples and Full HD entertainment.</p>
+          </div>
+
+          <ul class="plan-features">
+            <li>1080p Full HD</li>
+            <li>Watch on 2 devices</li>
+            <li>Better streaming quality</li>
+            <li>Unlimited movies &amp; TV shows</li>
+          </ul>
+
+          <a href="subscribe-confirm.html" class="btn-subscribe">Subscribe Now &rarr;</a>
+        </article>
+
+        <!-- PREMIUM PLAN (Highlighted) -->
+        <article class="plan-card featured">
+          <span class="plan-badge">Most Popular</span>
+          <div class="plan-header-box">
+            <span class="plan-tier-tag">4K + HDR</span>
+            <h3 class="plan-name">Premium Plan</h3>
+            <p class="plan-price">&#8377;649<span>/month</span></p>
+            <p class="plan-tagline">Cinema-grade 4K HDR for the whole family.</p>
+          </div>
+
+          <ul class="plan-features">
+            <li>4K + HDR resolution</li>
+            <li>Watch on 4 devices</li>
+            <li>Best streaming quality</li>
+            <li>Unlimited movies &amp; TV shows</li>
+          </ul>
+
+          <a href="subscribe-confirm.html" class="btn-subscribe">Subscribe Now &rarr;</a>
+        </article>
+      </div>
+
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="tvshows.html">TV Shows</a>
+      <a href="mylist.html">My List</a>
+      <a href="subscription.html">Subscription Plans</a>
+      <a href="profile.html">Profile</a>
+      <a href="homepage.html">About Netflix</a>
+      <a href="login.html">Sign In</a>
+    </div>
+    <p class="footer-title">Made by &mdash; Ravi Prasad | Renuka | Ravi Kumar</p>
+    <p class="footer-note">&copy; 2026 Netflix Clone | Made for Web Development Project</p>
+  </footer>
+</body>
+
+</html>
