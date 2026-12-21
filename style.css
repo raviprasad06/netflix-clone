@@ -651,7 +651,7 @@ a {
     background:
         linear-gradient(90deg, #080808 10%, rgba(0,0,0,0.88) 45%, rgba(0,0,0,0.3)),
         linear-gradient(0deg, #080808, transparent 35%),
-        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1800")
+        url("./images/hero-bg.jpg")
         center/cover no-repeat;
 }
 
